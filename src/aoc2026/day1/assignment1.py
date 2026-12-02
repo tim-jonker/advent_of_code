@@ -36,5 +36,5 @@ def least_common(file_path: str):
 
 
 if __name__ == '__main__':
-    # most_common("./input1.txt")
+    most_common("./input1.txt")
     least_common("./input1.txt")
